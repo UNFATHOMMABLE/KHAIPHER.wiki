@@ -19,4 +19,4 @@ Here, you can detail some of the projects you've worked on, their goals, and the
 Interested in collaborating or learning more? Here's how you can get involved with Khaipher.
 
 ## Contact Us
-For inquiries, please reach out to us at [contact@khaipher.com](https://www.youtube.com/watch?v=4B0XNThjO0E).
+For inquiries, please reach out to us at [contact@khaipher.com] 
